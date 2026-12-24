@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/chatak1126/LeetCodeDSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/chatak1126/LeetCodeDSA/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/chatak1126/LeetCodeDSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/chatak1126/LeetCodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/chatak1126/LeetCodeDSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/chatak1126/LeetCodeDSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/chatak1126/LeetCodeDSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/chatak1126/LeetCodeDSA/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/chatak1126/LeetCodeDSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/chatak1126/LeetCodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/chatak1126/LeetCodeDSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/chatak1126/LeetCodeDSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/chatak1126/LeetCodeDSA/tree/master/0056-merge-intervals) |
 | [0242-valid-anagram](https://github.com/chatak1126/LeetCodeDSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/chatak1126/LeetCodeDSA/tree/master/0451-sort-characters-by-frequency) |
 ## Greedy
 |  |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/chatak1126/LeetCodeDSA/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/chatak1126/LeetCodeDSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/chatak1126/LeetCodeDSA/tree/master/1903-largest-odd-number-in-string) |
 ## Two Pointers
 |  |
@@ -137,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/chatak1126/LeetCodeDSA/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/chatak1126/LeetCodeDSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/chatak1126/LeetCodeDSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/chatak1126/LeetCodeDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/chatak1126/LeetCodeDSA/tree/master/0567-permutation-in-string) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/chatak1126/LeetCodeDSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -165,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/chatak1126/LeetCodeDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
