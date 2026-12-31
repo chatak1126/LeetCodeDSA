@@ -178,4 +178,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/chatak1126/LeetCodeDSA/tree/master/0268-missing-number) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/chatak1126/LeetCodeDSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/chatak1126/LeetCodeDSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
